@@ -85,13 +85,13 @@ UPDATE_CHNL_LNK = environ.get('UPDATE_CHNL_LNK', 'https://t.me/+8-VFdmtafFRlYjQ1
 # 3. DATABASE CONFIGURATION (MongoDB)
 # ==============================================================================
 # Primary MongoDB Connection URI & Database details
-DATABASE_URI = environ.get('DATABASE_URI', ':mongodb+srv://<dipankuri8j\_db\_user>:<cAGDT94wlGcr7qcV>@cluster0.dpi9g13.mongodb.net/')
+# DATABASE_URI = environ.get('DATABASE_URI', ':mongodb+srv://<dipankuri8j\_db\_user>:<cAGDT94wlGcr7qcV>@cluster0.dpi9g13.mongodb.net/')
 DATABASE_NAME = environ.get('DATABASE_NAME', 'dipan')
 COLLECTION_NAME = environ.get('COLLECTION_NAME', 'dreamcinezone_files')
 
 # Secondary MongoDB for multiple DB load balancing
 MULTIPLE_DB = is_enabled(os.environ.get('MULTIPLE_DB', "False"), False)
-DATABASE_URI2 = environ.get('DATABASE_URI2', '')
+# DATABASE_URI2 = environ.get('DATABASE_URI2', '')
 
 # Fallback to primary database if multiple DB mode is disabled
 if not MULTIPLE_DB:
