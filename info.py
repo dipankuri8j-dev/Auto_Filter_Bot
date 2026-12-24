@@ -85,8 +85,8 @@ UPDATE_CHNL_LNK = environ.get('UPDATE_CHNL_LNK', 'https://t.me/+8-VFdmtafFRlYjQ1
 # 3. DATABASE CONFIGURATION (MongoDB)
 # ==============================================================================
 # Primary MongoDB Connection URI & Database details
-DATABASE_URI = environ.get('DATABASE_URI', 'mongodb+srv://dipan1:dipan1@cluster0.fsalksn.mongodb.net/')
-DATABASE_NAME = environ.get('DATABASE_NAME', 'dipan1')
+DATABASE_URI = environ.get('DATABASE_URI', 'mongodb+srv://dipan0:dipan0@cluster0.sxpcb8b.mongodb.net/')
+DATABASE_NAME = environ.get('DATABASE_NAME', 'dipan0')
 COLLECTION_NAME = environ.get('COLLECTION_NAME', 'dreamcinezone_files')
 
 # Secondary MongoDB for multiple DB load balancing
