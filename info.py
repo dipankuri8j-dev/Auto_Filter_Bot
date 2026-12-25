@@ -10,9 +10,9 @@ from os import environ
 # TELEGRAM CONFIGURATION
 # ==========================================
 
-API_ID = int(environ.get("API_ID", "37582819"))
-API_HASH = environ.get("API_HASH", "0bb937560059a3dfe5ed743da153774d")
-BOT_TOKEN = environ.get("BOT_TOKEN", "9272814545:AAEpP-rZD7WkP6wNX84MDqIRLEoq2995sfw")
+API_ID = int(environ.get("API_ID", ""))
+API_HASH = environ.get("API_HASH", "")
+BOT_TOKEN = environ.get("BOT_TOKEN", ":AAEpP-rZD7WkP6wNX84MDqIRLEoq2995sfw")
 
 # ==========================================
 # DATABASE CONFIGURATION
